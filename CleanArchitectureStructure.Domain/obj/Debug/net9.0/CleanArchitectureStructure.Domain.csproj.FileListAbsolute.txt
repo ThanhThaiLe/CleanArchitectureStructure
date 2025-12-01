@@ -1,0 +1,12 @@
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.AssemblyInfoInputs.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.AssemblyInfo.cs
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.csproj.CoreCompileInputs.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.csproj.AssemblyReference.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\bin\Debug\net9.0\CleanArchitectureStructure.Domain.deps.json
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\bin\Debug\net9.0\CleanArchitectureStructure.Domain.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\bin\Debug\net9.0\CleanArchitectureStructure.Domain.pdb
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\refint\CleanArchitectureStructure.Domain.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\CleanArchitectureStructure.Domain.pdb
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Domain\obj\Debug\net9.0\ref\CleanArchitectureStructure.Domain.dll

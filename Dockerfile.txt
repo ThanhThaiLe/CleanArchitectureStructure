@@ -1,0 +1,98 @@
+
+# ============================================
+# Dockerfile
+# ============================================
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+WORKDIR /app
+EXPOSE 5000
+
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+
+# Copy csproj files and restore dependencies
+COPY ["src/API/MyCompany.API/MyCompany.API.csproj", "src/API/MyCompany.API/"]
+COPY ["src/Application/MyCompany.Application/MyCompany.Application.csproj", "src/Application/MyCompany.Application/"]
+COPY ["src/Domain/MyCompany.Domain/MyCompany.Domain.csproj", "src/Domain/MyCompany.Domain/"]
+COPY ["src/Infrastructure/MyCompany.Infrastructure/MyCompany.Infrastructure.csproj", "src/Infrastructure/MyCompany.Infrastructure/"]
+
+RUN dotnet restore "src/API/MyCompany.API/MyCompany.API.csproj"
+
+# Copy everything else and build
+COPY . .
+WORKDIR "/src/src/API/MyCompany.API"
+RUN dotnet build "MyCompany.API.csproj" -c Release -o /app/build
+
+FROM build AS publish
+RUN dotnet publish "MyCompany.API.csproj" -c Release -o /app/publish /p:UseAppHost=false
+
+FROM base AS final
+WORKDIR /app
+COPY --from=publish /app/publish .
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+  CMD curl -f http://localhost:5000/health || exit 1
+
+ENTRYPOINT ["dotnet", "MyCompany.API.dll"]
+
+# ============================================
+# k8s/deployment.yml - Kubernetes Deployment
+# ============================================
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: enterprise-api
+  labels:
+    app: enterprise-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: enterprise-api
+  template:
+    metadata:
+      labels:
+        app: enterprise-api
+    spec:
+      containers:
+      - name: api
+        image: mycompany/enterprise-api:latest
+        ports:
+        - containerPort: 5000
+        env:
+        - name: ASPNETCORE_ENVIRONMENT
+          value: "Production"
+        - name: ConnectionStrings__DefaultConnection
+          valueFrom:
+            secretKeyRef:
+              name: db-secrets
+              key: sql-connection
+        - name: ConnectionStrings__MongoDb
+          valueFrom:
+            secretKeyRef:
+              name: db-secrets
+              key: mongo-connection
+        - name: ConnectionStrings__Redis
+          valueFrom:
+            secretKeyRef:
+              name: db-secrets
+              key: redis-connection
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "250m"
+          limits:
+            memory: "512Mi"
+            cpu: "500m"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 5000
+          initialDelaySeconds: 30
+          periodSeconds: 10
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 5000
+          initialDelaySeconds: 5
+          periodSeconds: 5

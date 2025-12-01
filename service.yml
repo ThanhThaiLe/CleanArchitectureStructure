@@ -1,0 +1,16 @@
+
+# ============================================
+# k8s/service.yml - Kubernetes Service
+# ============================================
+apiVersion: v1
+kind: Service
+metadata:
+  name: enterprise-api-service
+spec:
+  selector:
+    app: enterprise-api
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 5000
+  type: LoadBalancer

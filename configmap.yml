@@ -1,0 +1,11 @@
+
+# ============================================
+# k8s/configmap.yml - Configuration
+# ============================================
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: api-config
+data:
+  ASPNETCORE_ENVIRONMENT: "Production"
+  MongoDB__DatabaseName: "EnterpriseReadDb"

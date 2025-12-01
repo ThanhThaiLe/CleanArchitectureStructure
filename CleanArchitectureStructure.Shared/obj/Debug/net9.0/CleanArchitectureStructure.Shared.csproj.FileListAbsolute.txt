@@ -1,0 +1,11 @@
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\bin\Debug\net9.0\CleanArchitectureStructure.Shared.deps.json
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\bin\Debug\net9.0\CleanArchitectureStructure.Shared.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\bin\Debug\net9.0\CleanArchitectureStructure.Shared.pdb
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\CleanArchitectureStructure.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\CleanArchitectureStructure.Shared.AssemblyInfoInputs.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\CleanArchitectureStructure.Shared.AssemblyInfo.cs
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\CleanArchitectureStructure.Shared.csproj.CoreCompileInputs.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\CleanArchitectureStructure.Shared.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\refint\CleanArchitectureStructure.Shared.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\CleanArchitectureStructure.Shared.pdb
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.Shared\obj\Debug\net9.0\ref\CleanArchitectureStructure.Shared.dll

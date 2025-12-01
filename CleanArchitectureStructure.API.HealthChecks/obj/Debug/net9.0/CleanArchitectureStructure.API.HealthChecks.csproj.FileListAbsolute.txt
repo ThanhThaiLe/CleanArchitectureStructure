@@ -1,0 +1,11 @@
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\bin\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.deps.json
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\bin\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\bin\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.pdb
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.AssemblyInfoInputs.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.AssemblyInfo.cs
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.csproj.CoreCompileInputs.cache
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\refint\CleanArchitectureStructure.API.HealthChecks.dll
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\CleanArchitectureStructure.API.HealthChecks.pdb
+D:\Github\CleanArchitectureStructure\CleanArchitectureStructure.Solution\CleanArchitectureStructure.API.HealthChecks\obj\Debug\net9.0\ref\CleanArchitectureStructure.API.HealthChecks.dll

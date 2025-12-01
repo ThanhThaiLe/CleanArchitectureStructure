@@ -1,0 +1,875 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\backgroundjobs\\syncreadmodeljob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\backgroundjobs\\syncreadmodeljob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\backgroundjobs\\datacleanupjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\backgroundjobs\\datacleanupjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\valueobjects\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\valueobjects\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\valueobjects\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\exceptions\\businessruleexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\exceptions\\businessruleexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\events\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\events\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\events\\additional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\events\\additional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\enums\\productstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\enums\\productstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\enums\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\enums\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\enums\\customerstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\enums\\customerstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\eventhandlers\\productcreatedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\eventhandlers\\productcreatedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|solutionrelative:cleanarchitecturestructure.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\common\\behaviours\\loggingbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\common\\behaviours\\loggingbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\common\\behaviours\\cachingbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\common\\behaviours\\cachingbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\eventhandlers\\idomaineventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\eventhandlers\\idomaineventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\read\\readdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\read\\readdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|solutionrelative:cleanarchitecturestructure.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\caching\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\caching\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.api\\cleanarchitecturestructure.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|solutionrelative:cleanarchitecturestructure.api\\cleanarchitecturestructure.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\commands\\createproduct\\createproductcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\commands\\createproduct\\createproductcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\commands\\createproduct\\createproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\commands\\createproduct\\createproductcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\commands\\createproduct\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\commands\\createproduct\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67DEFF3-978B-4496-A971-9204213803F1}|CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj|solutionrelative:cleanarchitecturestructure.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\cleanarchitecturestructure.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\cleanarchitecturestructure.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\cleanarchitecturestructure.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\cleanarchitecturestructure.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\write\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\write\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\services\\eventbusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\services\\eventbusservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ADFD852-724F-4D74-B7DE-B136D9CE8040}|CleanArchitectureStructure.Infrastructure.MessageBus\\CleanArchitectureStructure.Infrastructure.MessageBus.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure.messagebus\\rabbitmq\\rabbitmqeventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ADFD852-724F-4D74-B7DE-B136D9CE8040}|CleanArchitectureStructure.Infrastructure.MessageBus\\CleanArchitectureStructure.Infrastructure.MessageBus.csproj|solutionrelative:cleanarchitecturestructure.infrastructure.messagebus\\rabbitmq\\rabbitmqeventbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\common\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\common\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A176A291-1C53-4278-B622-3625FA6EFC4E}|CleanArchitectureStructure.Domain\\CleanArchitectureStructure.Domain.csproj|solutionrelative:cleanarchitecturestructure.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\read\\collections\\orderreadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\read\\collections\\orderreadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\read\\collections\\customerreadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\read\\collections\\customerreadmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\read\\repositories\\productreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\read\\repositories\\productreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\read\\repositories\\orderreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\read\\repositories\\orderreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\eventhandlers\\orderconfirmedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\eventhandlers\\orderconfirmedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\persistence\\write\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\persistence\\write\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.infrastructure\\services\\datetimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EA0D87-A63B-458C-900A-3FD3FE13DB9E}|CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj|solutionrelative:cleanarchitecturestructure.infrastructure\\services\\datetimeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\queries\\getproducts\\getproductsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\queries\\getproducts\\getproductsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|d:\\github\\cleanarchitecturestructure\\cleanarchitecturestructure.solution\\cleanarchitecturestructure.application\\features\\products\\queries\\getproducts\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5396B585-E494-48C3-8CEC-6CFEF80C381A}|CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj|solutionrelative:cleanarchitecturestructure.application\\features\\products\\queries\\getproducts\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 101,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Additional.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Events\\Additional.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Events\\Additional.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Events\\Additional.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Events\\Additional.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:00:39.458Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataCleanupJob.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\DataCleanupJob.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\DataCleanupJob.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\DataCleanupJob.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\DataCleanupJob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:49:23.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:49:14.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:49:13.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BusinessRuleException.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Exceptions\\BusinessRuleException.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Exceptions\\BusinessRuleException.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Exceptions\\BusinessRuleException.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Exceptions\\BusinessRuleException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:49:11.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductStatus.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\ProductStatus.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Enums\\ProductStatus.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\ProductStatus.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Enums\\ProductStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:48:58.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductCategory.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\ProductCategory.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Enums\\ProductCategory.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\ProductCategory.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Enums\\ProductCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:48:57.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:48:57.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerStatus.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\CustomerStatus.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Enums\\CustomerStatus.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Enums\\CustomerStatus.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Enums\\CustomerStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:48:56.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:48:41.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoggingBehaviour.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Common\\Behaviours\\LoggingBehaviour.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Common\\Behaviours\\LoggingBehaviour.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Common\\Behaviours\\LoggingBehaviour.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Common\\Behaviours\\LoggingBehaviour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:42:59.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CachingBehaviour.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Common\\Behaviours\\CachingBehaviour.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Common\\Behaviours\\CachingBehaviour.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Common\\Behaviours\\CachingBehaviour.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Common\\Behaviours\\CachingBehaviour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:42:58.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDomainEventHandler.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\EventHandlers\\IDomainEventHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\EventHandlers\\IDomainEventHandler.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\EventHandlers\\IDomainEventHandler.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\EventHandlers\\IDomainEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:42:51.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CleanArchitectureStructure.API",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj",
+              "RelativeToolTip": "CleanArchitectureStructure.API\\CleanArchitectureStructure.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T07:54:06.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\Program.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.API\\Program.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\Program.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:53:13.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwCMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:51:15.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwCoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:47:55.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\DependencyInjection.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADgvw8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:46:05.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAApwCUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:43:38.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RabbitMQEventBus.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure.MessageBus\\RabbitMQ\\RabbitMQEventBus.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure.MessageBus\\RabbitMQ\\RabbitMQEventBus.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure.MessageBus\\RabbitMQ\\RabbitMQEventBus.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure.MessageBus\\RabbitMQ\\RabbitMQEventBus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:42:38.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EventBusService.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Services\\EventBusService.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Services\\EventBusService.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Services\\EventBusService.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Services\\EventBusService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:40:28.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RedisCacheService.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Caching\\RedisCacheService.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Caching\\RedisCacheService.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Caching\\RedisCacheService.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Caching\\RedisCacheService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwCgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:39:44.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ICurrentUserService.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:39:21.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwEwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:39:11.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SyncReadModelJob.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\SyncReadModelJob.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\SyncReadModelJob.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\SyncReadModelJob.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\BackgroundJobs\\SyncReadModelJob.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwDIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:39:06.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Entities\\Common\\BaseEntity.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Entities\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA4wBcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:37:13.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductReadRepository.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\ProductReadRepository.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\ProductReadRepository.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\ProductReadRepository.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\ProductReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:36:38.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OrderReadRepository.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\OrderReadRepository.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\OrderReadRepository.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\OrderReadRepository.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Repositories\\OrderReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:36:37.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReadDbContext.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\ReadDbContext.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\ReadDbContext.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\ReadDbContext.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\ReadDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:28:09.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CustomerReadModel.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\CustomerReadModel.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\CustomerReadModel.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\CustomerReadModel.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\CustomerReadModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:27:40.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CleanArchitectureStructure.Infrastructure",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\CleanArchitectureStructure.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T07:20:50.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CleanArchitectureStructure.Application",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\CleanArchitectureStructure.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T07:20:45.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderReadModel.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\OrderReadModel.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\OrderReadModel.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\OrderReadModel.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Read\\Collections\\OrderReadModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:18:13.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DateTimeService.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Services\\DateTimeService.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Services\\DateTimeService.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Services\\DateTimeService.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Services\\DateTimeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:16:58.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Services\\CurrentUserService.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:16:57.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GetProductsQueryHandler.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQueryHandler.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:14:18.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "GetProductsQuery.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\Queries\\GetProducts\\GetProductsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:14:12.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateProductCommandValidator.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:13:47.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommand.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:13:30.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CreateProductCommandHandler.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\Commands\\CreateProduct\\CreateProductCommandHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:13:29.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderConfirmedEventHandler.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\OrderConfirmedEventHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\OrderConfirmedEventHandler.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\OrderConfirmedEventHandler.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\OrderConfirmedEventHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:12:55.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Entities\\Order.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwCoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:08:10.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductCreatedEventHandler.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Application\\Features\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA1wAYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:06:34.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwDkAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:06:25.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Email.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\ValueObjects\\Email.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\ValueObjects\\Email.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\ValueObjects\\Email.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\ValueObjects\\Email.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:04:56.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Money.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\ValueObjects\\Money.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\ValueObjects\\Money.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\ValueObjects\\Money.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\ValueObjects\\Money.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:04:20.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DomainEvent.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Events\\DomainEvent.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Events\\DomainEvent.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Events\\DomainEvent.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Events\\DomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:03:39.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwCoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T06:56:15.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\ValueObjects\\Address.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Domain\\ValueObjects\\Address.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Domain\\ValueObjects\\Address.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Domain\\ValueObjects\\Address.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwB8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T06:55:49.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "D:\\Github\\CleanArchitectureStructure\\CleanArchitectureStructure.Solution\\CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "CleanArchitectureStructure.Infrastructure\\Persistence\\Write\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwBwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T06:54:45.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
